@@ -345,4 +345,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **SkyMail AI** - Transforming email marketing with the power of artificial intelligence.
 
-*Built with ❤️ by the SkyMail AI team*
+*Built with ❤️ by Derril Filemon
